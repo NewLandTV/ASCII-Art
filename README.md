@@ -6,7 +6,7 @@ American Standard Code for Information Interchange.
 
 # Related Videos(관련 영상)
 
-## 01. 개발노트 p.663
+## 01. Dev Note(개발노트) p.663
 
 [![Development Note p.663](https://img.youtube.com/vi/OqICu9jezig/0.jpg)](https://www.youtube.com/watch?v=OqICu9jezig)
 
