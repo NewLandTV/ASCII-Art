@@ -4,6 +4,12 @@ American Standard Code for Information Interchange.
 
 미국 정보 교환 표준 부호.
 
+# Related Videos(관련 영상)
+
+## 01. 개발노트 p.663
+
+[![Development Note p.663](https://img.youtube.com/vi/OqICu9jezig/0.jpg)](https://www.youtube.com/watch?v=OqICu9jezig)
+
 # References & Links(참고 및 링크)
 
 - [참고 소스코드(C)](https://www.a1k0n.net/2011/07/20/donut-math.html)
